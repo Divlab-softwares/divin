@@ -40,7 +40,7 @@ const projects: Project[] = [
     imageBack: "/assets/argus-back.png",
     categories: ["IA", "Produit"],
     stack: ["Flutter", "FastAPI", "Python", "IA"],
-    href: "https://argus-presentation.divlab.site",
+    href: "https://aishield-erp.divlab.site",
   },
   {
     title: "SENTINELLE",
@@ -52,7 +52,7 @@ const projects: Project[] = [
     categories: ["Produit", "IA"],
     stack: ["flutter", "FastAPI", "Python", "IA"],
     github: "",
-    href: "https://argus-presentation.divlab.site",
+    href: "https://argus.divlab.site",
   },
   {
     title: "DIVLAB Site",
@@ -74,6 +74,7 @@ const projects: Project[] = [
     categories: ["IA", "Web"],
     stack: ["Next.js", "React", "IA"],
     github: "https://github.com/Divlab-softwares/DivlabAi",
+    href: "https://ai.divlab.site"
   },
   {
     title: "Echo-local",
@@ -119,12 +120,13 @@ const projects: Project[] = [
     imageBack: "/assets/sous-nos-pieds.png",
     categories: ["Data", "Produit"],
     stack: ["ESP32", "MicroPython", "Data", "Web"],
+    href: "https://www.wikidebrouillard.org/wiki/Perm%C3%A9asol_POCL"
   },
   {
     title: "Ecosystem",
     eyebrow: "Prototype d’écosystème interactif",
     description: "Une plateforme pour explorer et comprendre les interactions dans un écosystème.",
-    long: "DIVLAB-training est une plateforme gratuite et open-source construite sur Next.js et Tailwind CSS, conçue pour aider les formateurs, éducateurs et créateurs de cours à offrir des expériences d'apprentissage de haute qualité tout en augmentant leurs revenus. Plutôt que d'être un simple tableau de bord administratif, DIVLAB-training fournit aux formateurs les outils dont ils ont besoin pour gérer leurs cours, engager les apprenants et créer des relations durables. En combinant les technologies web modernes avec des tableaux de bord intuitifs, elle permet aux formateurs de se concentrer sur ce qui compte vraiment : enseigner et accroître leur impact.",
+    long: "Ecosystem est ne plateforme qui regroupe plusieurs outils directement prêts à emploi, afin de faciliter certaines opérations d’entreprise ; Et surtout d’avoir tous les outils directement a porté de main.",
     image: "/assets/ecosystem.png",
     imageBack: "/assets/ecosystem-back.png",
     categories: ["Data", "Produit"],
@@ -244,9 +246,9 @@ export default function Portfolio() {
 
       <section className="hero shell" id="top">
         <div className="hero-copy reveal">
-          <p className="kicker"><span className="pulse" /> Disponible pour un stage de 1 à 3 mois</p>
+          <p className="kicker"><span className="pulse" /> Disponible pour une nouvelle mission</p>
           <h1>Je transforme des idées ambitieuses en <em>produits utiles.</em></h1>
-          <p className="hero-lead">Étudiant ingénieur, développeur et fondateur de DIVLAB. Je travaille à l’intersection du logiciel, de la donnée et de l’intelligence artificielle — avec une obsession : passer du concept à quelque chose qui fonctionne vraiment.</p>
+          <p className="hero-lead">Étudiant ingénieur, développeur et fondateur de DIVLAB. Je travaille à l’intersection du logiciel, de la donnée et de l’intelligence artificielle - avec une obsession : passer du concept à quelque chose qui fonctionne vraiment.</p>
           <div className="hero-actions">
             <a className="button primary" href="#projets">Explorer mes projets <ArrowIcon /></a>
             <a className="button ghost" href="/CV-Ange_Divin_NGANA_NONGNI.pdf" download>Télécharger mon CV</a>
@@ -264,7 +266,7 @@ export default function Portfolio() {
           </div>
           <div className="mascot-card" onClick={() => { setMascotIndex((mascotIndex + 1) % mascotLines.length); setMascotAction("welcome"); }}>
             <img key={mascotAction} src={`/animations/mascot/${mascotAction}.webp`} alt="Mascotte DIVLAB" />
-            <div><small>DIVLAB COMPANION</small><p>{mascotLines[mascotIndex]}</p><span>Cliquez pour me faire parler</span></div>
+            <div><small>DIVLAB AI</small><p>{mascotLines[mascotIndex]}</p><span>Cliquez pour me faire parler</span></div>
           </div>
         </div>
       </section>
